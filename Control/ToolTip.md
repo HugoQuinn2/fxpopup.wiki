@@ -94,7 +94,7 @@ ToolTip toolTipWhatsapp = new ToolTip("Whatsapp", whatsapp, HPos.RIGHT);
 ```
 
 <p align="center">  
-  <img src="../img/tool-tip/tool-tip-social-media-example.gif" alt="example">  
+  <img src="https://github.com/user-attachments/assets/ac5cf188-9ca7-4d03-9abf-79aead850f87" alt="example">  
 </p>  
 
 ### User Card
@@ -131,5 +131,5 @@ toolTip.getText().setStyle("-fx-font-weight: bold;");
 ```
 
 <p align="center">  
-  <img src="../img/tool-tip/tool-tip-user-example.gif" alt="example">  
+  <img src="https://github.com/user-attachments/assets/e6053447-d192-4752-b8d1-21ff948ccbdd" alt="example">  
 </p>  
