@@ -77,5 +77,5 @@ hoverImage.hoverProperty().addListener((obs, wasHover, isHover) -> {
 ```
 
 <p align="center">  
-  <img src="../img/overlay/example-overlay-hover.gif" alt="Logo">  
+  <img src="https://github.com/user-attachments/assets/e02a71a6-fd6b-47f8-90c6-5096d2f72026" alt="Logo">  
 </p> 
