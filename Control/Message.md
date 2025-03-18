@@ -2,7 +2,7 @@
 
 # Message
 <p align="center">  
-  <img src="../img/message/messages.png" alt="Logo">  
+  <img src="https://github.com/user-attachments/assets/85e0a9a0-2bbb-4b17-9199-131bfb2ef7db" alt="Logo">  
 </p>  
 
 A `Message` is an [HBox](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/layout/HBox.html) object that has the objective of showing a text that stands out from the others, its style changes depending on the type of message to be shown, by default it is shown with `MessageType.NONE`, `INFO`, `SUCCESS`, `ERROR`, `WARNING` can be used, if a `duration` time is added, it is eliminated  by itself just when the message is on a [Scene](https://www.bing.com/search?q=javafx%20Scene&cvid=21c7baf3822a4fa082940722128ff845&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQRRg7MgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEEUYPDIGCAcQRRg8MgYICBBFGDwyCAgJEOkHGPxV0gEIMjA1M2owajSoAgiwAgE&FORM=ANAB01&PC=U531)
@@ -82,7 +82,8 @@ Create a message with custom title, context, message type and duration. The mess
 ### Quick start
 Let's say you are creating an application that when a new record is generated or a user sends you a message, you want to notify the user, you can create a simple message and display it with `FxPopup`
 
-```java // Implement FxPopup to your project  
+```java 
+// Implement FxPopup to your project  
 import io.github.hugoquinn2.fxpopup.controller.FxPopup;  
 import io.github.hugoquinn2.fxpopup.control.Message;  
   
@@ -101,7 +102,7 @@ fxPopup.add(notificationUser);
 ```  
 
 <p align="center">  
-  <img src="../img/message/message-quick-start.png" alt="Example">  
+  <img src="https://github.com/user-attachments/assets/53b0f1c3-ec31-4e85-b4fb-5736fa689f2e" alt="Example">  
 </p>  
 
 ### Implements customisation.
@@ -126,7 +127,7 @@ fxPopup.add(notificationUser);
 ```  
 
 <p align="center">  
-  <img src="../img/message/message-custom-1.png" alt="Example">  
+  <img src="https://github.com/user-attachments/assets/0520a9fd-ca33-494f-b071-f74ca7eb80e3" alt="Example">  
 </p>  
 
 #### Example 2.
@@ -157,5 +158,5 @@ fxPopup.add(notificationUser);
 ```  
 
 <p align="center">  
-  <img src="../img/message/message-custom-2.png" alt="Example">  
+  <img src="https://github.com/user-attachments/assets/c9c3c72f-e2cf-4d18-9258-ef0d6343a37c" alt="Example">  
 </p>
