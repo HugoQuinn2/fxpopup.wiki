@@ -44,7 +44,7 @@ Create a form with a reference model, this most contain `@Form`
 ### Quick start
 To create an automatic form, we need the structure template and the verification template. In this, we will create a user registration form.
 
-> To discover all the field types you can create and the verifications you can add, go to [@FormField](../Anotations/FormField.md)..
+> To discover all the field types you can create and the verifications you can add, go to [@FormField](https://github.com/HugoQuinn2/fxpopup/wiki/FormField)..
 
 #### Structure model
 
