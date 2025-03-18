@@ -12,7 +12,7 @@
 - [Message](https://github.com/HugoQuinn2/fxpopup/wiki/Message)
 - [Overlay](https://github.com/HugoQuinn2/fxpopup/wiki/Overlay)
 - [Thumbnail Image](https://github.com/HugoQuinn2/fxpopup/wiki/ThumbnailImage)
-- [Tool Tip](Tool%20Tip)
+- [Tool Tip](https://github.com/HugoQuinn2/fxpopup/wiki/ToolTip)
 
 </details>
 
