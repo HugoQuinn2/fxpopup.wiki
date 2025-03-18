@@ -1,5 +1,5 @@
 # Form
-A `Form` is a VBox object that, using a structure model (`@Form` & `@FormField`) and a validation model (`implements FxPopupForm<T>`), automatically generates a form.
+A `Form` is a VBox object that, using a structure model (`@Form` & [@FormField](../Anotations/FormField.md)) and a validation model (`implements FxPopupForm<T>`), automatically generates a form.
 
 > If an exception is thrown in the validation model, the message will be displayed in `.form-error`
 
@@ -44,7 +44,7 @@ Create a form with a reference model, this most contain `@Form`
 ### Quick start
 To create an automatic form, we need the structure template and the verification template. In this, we will create a user registration form.
 
-> To discover all the field types you can create and the verifications you can add, go to @FormField..
+> To discover all the field types you can create and the verifications you can add, go to [@FormField](../Anotations/FormField.md)..
 
 #### Structure model
 
