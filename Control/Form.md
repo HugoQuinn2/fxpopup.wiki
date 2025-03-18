@@ -1,5 +1,5 @@
 # Form
-A `Form` is a VBox object that, using a structure model (`@Form` & [@FormField](../Anotations/FormField.md)) and a validation model (`implements FxPopupForm<T>`), automatically generates a form.
+A `Form` is a VBox object that, using a structure model (`@Form` & [@FormField](https://github.com/HugoQuinn2/fxpopup/wiki/FormField)) and a validation model (`implements FxPopupForm<T>`), automatically generates a form.
 
 > If an exception is thrown in the validation model, the message will be displayed in `.form-error`
 
