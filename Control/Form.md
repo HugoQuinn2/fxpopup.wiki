@@ -91,5 +91,5 @@ Form userRegistration = new Form(new UserRegistrationForm());
 ```
 
 <p align="center">  
-  <img src="../img/form/form-quick-start.png">  
+  <img src="https://github.com/user-attachments/assets/ff2b4623-4be5-43fe-a5e7-f4574e5cf48c">  
 </p>  
