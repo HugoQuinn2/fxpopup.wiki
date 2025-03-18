@@ -11,7 +11,7 @@ A `Message` is an [HBox](https://docs.oracle.com/javase/8/javafx/api/javafx/scen
 
 ## XML Structure.
 ```
-Message
+Message (.message)
 ├── Pane (.message-indicator)
 ├── VBox (.message-content-container)
 │   ├── Label (.message-title)
